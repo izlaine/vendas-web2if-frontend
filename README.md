@@ -2,7 +2,7 @@
 
 Trabalho final da disciplina **Programação Web 2**
 Professor: **Danilo Souza Almeida**
-Aluno: **Rodrigo Justo da Silva**
+Aluno: **izlaine Carla  Wilhelm**
 
 Aplicação frontend em **Angular 21** (standalone components + signals) com a biblioteca de componentes **PrimeNG 21** (tema Aura + PrimeIcons), que consome a API REST do backend `vendas-web2if-backend` (Spring Boot).
 
